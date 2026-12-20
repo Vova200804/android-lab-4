@@ -1,0 +1,4 @@
+Фотографии Ромена Ги (Romain Guy), без изменений. CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
+https://github.com/google-developer-training/basic-android-kotlin-compose-training-courses/tree/71526b946d01f467eb10abbd475baabe227c60e0
+Учебные строки из курса Android Basics with Compose. Лицензия репозитория Apache 2.0 приложена в файле Apache-2.0.txt.
